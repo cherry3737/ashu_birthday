@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Happy Birthday, Ashu 🎬</title>
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    background: radial-gradient(circle at top left, #0a192f, #112240, #0f2027);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+  }
+
+  .card {
+    text-align: center;
+    padding: 40px 60px;
+    background: rgba(255,255,255,0.05);
+    border: 2px solid #00e0ff;
+    border-radius: 20px;
+    box-shadow: 0 0 25px #00e0ff;
+    animation: fadeIn 1.6s ease;
+    max-width: 720px;
+  }
+
+  h1 {
+    font-size: 2.4rem;
+    color: #00e0ff;
+    margin: 0 0 6px;
+  }
+
+  h2 {
+    font-size: 1.1rem;
+    color: #d7eaf0;
+    margin: 0;
+    font-weight: 400;
+  }
+
+  p {
+    color: #cbd8df;
+    font-size: 1rem;
+    margin-top: 18px;
+    line-height: 1.5;
+  }
+
+  button {
+    margin-top: 22px;
+    background: #00e0ff;
+    color: #000;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.18s;
+  }
+  button:hover { transform: translateY(-2px); }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to   { opacity: 1; transform: scale(1); }
+  }
+
+  .light {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background: #00e0ff;
+    border-radius: 50%;
+    animation: moveLight 9s linear infinite;
+    opacity: 0.12;
+  }
+  @keyframes moveLight {
+    0% { top: 90%; left: 5%; }
+    50% { top: 12%; left: 88%; }
+    100% { top: 90%; left: 5%; }
+  }
+
+  /* small caption under button */
+  .caption {
+    font-size: 0.88rem;
+    color: #9fb7c4;
+    margin-top: 8px;
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <h1>🎉 Happy Birthday, Ashu! 🎬</h1>
+  <h2>The one who makes everything look cinematic 💻✨</h2>
+
+  <p>
+    Seriously, you’re insanely good at what you do — editing, creating, and bringing things to life.
+    You’ve helped me so much, and I’ll always remember that.
+    Hope you have the most fun birthday ever — stay happy and keep smiling! 🎂💙
+  </p>
+
+  <button id="surpriseBtn">Click Me 🎈</button>
+  <div class="caption">(Go on… click it 👀)</div>
+</div>
+
+<div class="light"></div>
+
+<script>
+  // Popup message (neutral/friendly tone with "bear with me" + birthday wish)
+  const popupMessage = "Just bear with me if I ever get too much 😅 — hope you have a fun day, Ashu! 🎈";
+
+  document.getElementById('surpriseBtn').addEventListener('click', () => {
+    alert(popupMessage);
+  });
+</script>
+
+</body>
+</html>
